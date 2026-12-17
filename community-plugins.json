@@ -82556,5 +82556,12 @@
     "author": "Raju Tukaram Waghmare",
     "description": "All-in-one sync: Google Drive (with E2EE and full plugins/themes sync) plus automatic Desktop Git backup. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rajuwaghmare92/omnisync"
+  }  ,
+  {
+    "id": "vault-mesh",
+    "name": "Vault Mesh",
+    "author": "shiba__inu",
+    "description": "Search, backlink and dedupe across multiple vaults. Free core (3 vaults), Pro unlock for cross-vault search, backlinks and local MCP.",
+    "repo": "been2531/vault-mesh"
   }
 ]
